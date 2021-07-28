@@ -41,6 +41,6 @@ Feel free to explore ideas, issues, suggestions, and bugs, and if you feel so in
 
 ## A quick note about licensing
 
-OBS Studio is an open source program licensed under the [GPLv2](https://github.com/obsproject/obs-studio/blob/master/COPYING). That means that if you create a plugin for OBS Studio or a modified version of OBS Studio and distribute it in binary form, you must give users a way to access the source code of your binary. Otherwise, you will be in violation of the license. The easiest way to do this is to have a public Github repository of your fork or plugin, and include a text file in your download for the binary containing a link to the repo. The relevant part of the license is under section 3 of the GPLv2.
+Cboard is an open source program licensed under the [GPLv3](https://github.com/cboard-org/cboard/blob/master/LICENSE).
 
 Thanks for being willing to help out, and good luck!
