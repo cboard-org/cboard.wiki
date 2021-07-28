@@ -1,7 +1,7 @@
 
 [Cboard](https://app.cboard.io) is an augmentative and alternative communication (AAC) web application, allowing users with speech and language impairments (autism, cerebral palsy) to communicate by symbols and text-to-speech.
 
-![Cboard GIF demo](public/videos/demo.gif)
+![Cboard GIF demo](https://github.com/cboard-org/cboard/blob/master/public/videos/demo.gif)
 
 * Official OBS Studio Builds: https://github.com/obsproject/obs-studio/releases
 * Building OBS Studio Manually: [[Install Instructions]]
