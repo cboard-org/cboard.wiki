@@ -33,30 +33,11 @@ It's also recommended to examine some of the featured repositories to see how th
 
 ### 4. Check out issues on the Ideas page and the Bug Tracker
 
-Many user post ideas and suggestions for improvements to OBS on the OBS Ideas page. You can find the Ideas page (Fider) here: [https://ideas.obsproject.com/](https://ideas.obsproject.com/)
+Many user post ideas and suggestions for improvements to Cboard on the discussions page. You can find the page here: [https://github.com/cboard-org/cboard/discussions/](https://github.com/cboard-org/cboard/discussions)
 
 OBS Studio currently tracks bugs on [GitHub Issues](https://github.com/obsproject/obs-studio/issues).
 
 Feel free to explore ideas, issues, suggestions, and bugs, and if you feel so inclined, try your hand at implementing one!
-
-## Plugin Development
-
-Many people want to get into OBS Studio development in order to make a plugin, rather than alter core functionality. It turns out that OBS code is already pretty modular, and many features that are considered "core" features are actually plugins that just come bundled with OBS, so learning about OBS development really means learning about plugin development as well.
-
-For more details on plugin development, check this page of the documentation: [https://obsproject.com/docs/plugins.html](https://obsproject.com/docs/plugins.html)
-
-### Example plugins
-
-* Example source plugin: [Color Source](https://github.com/obsproject/obs-studio/blob/master/plugins/image-source/color-source.c)
-* Example service plugin: [Custom RTMP Service](https://github.com/obsproject/obs-studio/blob/master/plugins/rtmp-services/rtmp-custom.c)
-* Example encoder plugin: [x264 Encoder](https://github.com/obsproject/obs-studio/blob/master/plugins/obs-x264/obs-x264.c)
-* Example output plugin: [FLV Output](https://github.com/obsproject/obs-studio/blob/master/plugins/obs-outputs/flv-output.c)
-
-## Scripting
-
-Many people want to write modules for OBS, but are not familiar with C/C++, or don't want to go through the trouble of setting up a build environment. Fortunately, OBS is capable of running Lua and Python scripts via the bundled LuaJIT or your system's Python environment. These scripts are capable of accessing the OBS API and doing many of the same things you could do by writing OBS C/C++ code directly. In fact, you can even make new plugins with Lua (though not with Python).
-
-For more details on scripting, check this page of the documentation: https://obsproject.com/docs/scripting.html
 
 ## A quick note about licensing
 
