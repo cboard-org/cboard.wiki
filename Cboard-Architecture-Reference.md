@@ -8,3 +8,5 @@
 * We have redundant virtual machines using docker images for every Cboard service. We also use Azure services for media storage, translation, and backups.
 * Cboard uses an email dispatch service in the cloud called SendGrid.
 * Cboard uses a translation service in the cloud called Crowdin.
+
+![Cboard Architecture](https://github.com/cboard-org/cboard-io/blob/master/images/cboard-architecture.png)
