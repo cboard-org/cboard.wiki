@@ -1,34 +1,35 @@
 
 Interested in contributing to Cboard? Thanks! There are plenty of ways you can help.
+
 Please take a moment to review this document in order to make the contribution process easy and effective for everyone involved.
 Following these guidelines helps to communicate that you respect the time of the developers managing and developing this open source project. In return, they should reciprocate that respect in addressing your issue or assessing patches and features. Follow this guide to get up and running.
 
 ## A few things to know
-If you're interested in doing OBS Studio development, you should be experienced in both the C and C++ programming languages, and Objective-C for Apple systems (optionally). It is highly recommended that you read [OBS Studio's Contributing guide](https://github.com/obsproject/obs-studio/blob/master/CONTRIBUTING.rst) so that you know code guidelines as well as what is required when you want to submit a change.
+
+In order to contribute as a developer, you will need to have a basic understanding of [React](https://facebook.github.io/react/docs/hello-world.html) and probably [Redux](https://egghead.io/courses/getting-started-with-redux), you will also need to be familiar with [Material-UI](https://material-ui.com/).
+ It is highly recommended that you read [Cboard Contributing guide](https://github.com/cboard-org/cboard/blob/master/CONTRIBUTING.md) so that you know code guidelines as well as what is required when you want to submit a change.
 
 ## Developer Chat
-Our developer community is always helpful to new developers wanting to get their feet wet with OBS programming. If you ever need help you can join the developer chat on Discord here: **[https://discord.gg/obsproject](https://discord.gg/7hSSeQB)**
+Our developer community is always helpful to new developers wanting to get their feet wet with Cboard programming. If you ever need help you can join the developer chat on Discord here: **[https://discord.gg/cboard](https://discord.gg/TEH8uxh)**
 
-## Starting OBS Development
+## Starting Cboard Development
 
 ### 1. Get the code
-Check out the source code for OBS Studio from Github: [https://github.com/obsproject/obs-studio](https://github.com/obsproject/obs-studio)
+Check out the source code for Cboard from Github: [https://github.com/cboard-org/cboard](https://github.com/cboard-org/cboard)
 
 ```
-git clone --recursive https://github.com/obsproject/obs-studio.git
+git clone --recursive https://github.com/cboard-org/cboard.git
 ```
 
 Don't forget the `--recursive` argument to get all submodules.
 
 ### 2. Build the code
-The next step is to get the program building so that you can start making your modifications or plugins.
-
-A guide for building OBS Studio for your platform can be found here: [https://github.com/obsproject/obs-studio/wiki/Install-Instructions](https://github.com/obsproject/obs-studio/wiki/Install-Instructions)
+The next step is to get the program building so that you can start making your modifications.
 
 ### 3. Read the documentation
-OBS's reference documentation can be found here: [https://obsproject.com/docs/](https://obsproject.com/docs/)
+Cboard reference documentation can be found here: [[Cboard Architecture Reference]]
 
-It's also recommended to examine some of the default plugins to see how they interact with the API in OBS Studio. Note that the OBS core (/libobs) is separate from the OBS UI (/ui), which is also separate from OBS core plugins (/plugins), so you can begin to see how the different modules of code fit together.
+It's also recommended to examine some of the featured repositories to see how they interact with Cboard, specially the [API repository](https://github.com/cboard-org/cboard-api), and the [Mobile application repository](https://github.com/cboard-org/ccboard), so you can begin to see how the different modules of code fit together.
 
 ### 4. Check out issues on the Ideas page and the Bug Tracker
 
