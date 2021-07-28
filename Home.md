@@ -10,16 +10,16 @@ If you're looking for any kind of assistance with Cboard, the site has a help po
 * [Cboard Help Portal](https://www.cboard.io/help/)
 
 For Support Questions, Discord, the forum are available:  
-* [Cboard Discord](http://discord.gg/obsproject)
+* [Cboard Discord](https://discord.gg/TEH8uxh)
 * [Cboard support email](mailto:support@cboard.io) 
 
-More info about OBS Studio can be found in the Readme:
-* [ReadMe](https://github.com/obsproject/obs-studio/blob/master/README.rst)
+More info about Cboard can be found in the Readme:
+* [ReadMe](https://github.com/cboard-org/cboard/blob/master/README.md)
 
 Developers see the getting started tutorial, contributing guidelines, and copying info:
-* [[Getting Started with OBS Studio Development]]
-* [Contributing](https://github.com/obsproject/obs-studio/blob/master/CONTRIBUTING.rst)
-* [Copying](https://github.com/obsproject/obs-studio/blob/master/COPYING)
+* [[Getting Started with Cboard Development]]
+* [Contributing](https://github.com/cboard-org/cboard/blob/master/CONTRIBUTING.md)
+* [Code of conduct](https://github.com/cboard-org/cboard/blob/master/CODE_OF_CONDUCT.md)
 
 For Development related Questions there is also a forum available:  
-* [OBS General Development Forum](https://obsproject.com/forum/list/general-development.21/)
+* [Cboard General Development Forum](https://discord.gg/j3red88FgN)
