@@ -67,15 +67,15 @@ To register for Cboard, begin by following the steps on the Welcome page where y
 
 ![Cboard website](https://www.cboard.io/images/help/website.png "Cboard website")
 
-![Welcome page](/images/help/welcome-page.png "Welcome page")
+![Welcome page](https://www.cboard.io/images/help/welcome-page.png "Welcome page")
 
 If you are a new user, press SIGN UP, and a short form will pop up asking for basic information in order to create your account.
 
-![Cboard signup](/images/help/signup.png "Cboard signup")
+![Cboard signup](https://www.cboard.io/images/help/signup.png "Cboard signup")
 
 Once you have filled out this information, you will receive an e-mail shortly after with a link to follow in order to confirm your account.
 
-![Email signup](/images/help/signupemail.png "Email signup")
+![Email signup](https://www.cboard.io/images/help/signupemail.png "Email signup")
 
 This information is only held by the company to support use of Cboard and offer help when necessary. It is not shared with other organizations, (See [Privacy details](https://www.cboard.io/privacy/)).
 
@@ -89,19 +89,19 @@ Yes! On the login page, you will be given the option to sign up with your Google
 
 To log in to Cboard, you follow the first step used to sign up, but instead of selecting SIGN UP on the Welcome screen, select LOGIN. You will then be asked to provide the e-mail you initially signed up with, and the password you set up.
 
-![Cboard login](/images/help/login.png "Cboard login")
+![Cboard login](https://www.cboard.io/images/help/login.png "Cboard login")
 
 ### What are the different options to configure Cboard?
 
 Once you login to Cboard, you can access different options to configure and develop the Communication Board provided when Cboard is in unlocked mode. See the list of all the key options below:
 
-![Cboard settings](/images/help/settings.png "Cboard settings")
+![Cboard settings](https://www.cboard.io/images/help/settings.png "Cboard settings")
 
 ### <a name='HowdoIlogout'></a>How do I logout?
 
 You can log out by selecting the settings icon, and the option will appear in red. You can also select the lock symbol on the right corner, click three times and once you unlocked the screen and the red bar appears, select the icon to the left of the lock (your picture if you have one loaded) and the option to log out will appear in red.
 
-![Cboard logout](/images/help/logout.png "Cboard logout")
+![Cboard logout](https://www.cboard.io/images/help/logout.png "Cboard logout")
 
 ### <a name='Whatisthedifferencebetweenaregisteredandanon-registereduser'></a>What is the difference between a registered and a non-registered user?
 
@@ -127,7 +127,7 @@ Cboard is completely free of any charge.
 
 Cboard is available online using a wide variety of devices, including desktops, tablets and mobile phones using Mac, Windows and Android operating systems. It is best viewed in browsers such as Chrome, Firefox, Edge and Safari and an Android app is available from Google Play.
 
-![Browser support](/images/help/browsers.png "Browser support")
+![Browser support](https://www.cboard.io/images/help/browsers.png "Browser support")
 
 Because Cboard is a web based app it will respond to the settings provided by the individual browsers. This may mean you have different results to the settings provided by Cboard. For example you may find different speech options being offered.
 
@@ -139,7 +139,7 @@ Please ask Cboard about using high contrast mode for those with visual impairmen
 
 Cboard comes with support for 33 languages. To select a different language go to SETTINGS – select LANGUAGE and those available will appear. Make a choice and a ‘tick’ will appear beside the language.
 
-<div><iframe width="420" height="315" src="https://www.youtube.com/embed/HHq9b3dJ0zM" frameborder="0" allowfullscreen mark="crwd-mark"></iframe></div>
+
 
 ### <a name='CanCboardreadmymessageoutaloud'></a>Can Cboard read my message out aloud?
 
@@ -149,19 +149,19 @@ Yes, Cboard uses the synthetic speech output available on your device to read ou
 
 In order to adjust speech capabilities, go into SETTINGS, and under the LANGUAGE category is the SPEECH category. When you select SPEECH, you will be able to edit the pitch and pace of speech on Cboard.
 
-![Speech capabilities](/images/help/speech.png "Speech capabilities")
+![Speech capabilities](https://www.cboard.io/images/help/speech.png "Speech capabilities")
 
 ### <a name='Exportandimport'></a>Export and import
 
 Both options to export are within SETTINGS in the SYSTEM category, below Language and Speech. The EXPORT category will give you the option to upload either an OpenBoard or PDF. The IMPORT category will open your saved files once you select RESTORE.
 
-![Export capabilities](/images/help/export.png "Export capabilities")
+![Export capabilities](https://www.cboard.io/images/help/export.png "Export capabilities")
 
 ### <a name='Displaycapabilities'></a>Display capabilities
 
 Display settings can be edited in SETTINGS, within the SYSTEM category. The Display option is right below Export and Import. One you select DISPLAY, you can change the UI size as well as the app Font size by selecting the size you want. The red dot should be under the size you want to choose.
 
-![Display capabilities](/images/help/display.png "Display capabilities")
+![Display capabilities](https://www.cboard.io/images/help/display.png "Display capabilities")
 
 ### <a name='CanIchangeanynavigationsettings'></a>Can I change any navigation settings?
 
@@ -171,7 +171,7 @@ Use the NAVIGATION section to edit and facilitate the way you use to move around
 
 In order to edit and facilitate navigating through Cboard, select NAVIGATION, the last menu item within SYSTEM (all in Settings) allows you to add certain details to make using the board easier. The first option within Navigation allows a larger ‘back’ button that is easier to select because of the size. The second adds an ‘x’ button to make it easier to delete symbols, and the third makes it easier to unlock by requiring only one click to unlock settings.
 
-![Navigation  capabilities](/images/help/navigation.png "Navigation capabilities")
+![Navigation  capabilities](https://www.cboard.io/images/help/navigation.png "Navigation capabilities")
 
 ## <a name='Settings'></a>Settings
 
@@ -189,13 +189,13 @@ To print your board, press the printer logo on the left hand side of the black H
 
 In order to see Cboard in fullscreen, unlock the screen by pressing the lock symbol on the right hand side, and then on the highest row (the black bar), the second symbol from the left that looks like a rectangle expands the screen.
 
-![fullscreen capabilities](/images/help/fullscreen.png "Fullscreen")
+![fullscreen capabilities](https://www.cboard.io/images/help/fullscreen.png "Fullscreen")
 
 ### <a name='HowdoIshareaboard'></a>How do I share a board?
 
 To share a board, unlock the screen by pressing the lock symbol on the right hand side, then on the highest row (the black bar), the third symbol from the right gives you the option to share your board on either email, Facebook, Twitter, or copy the link to send to someone.
 
-<div><iframe width="420" height="315" src="https://www.youtube.com/embed/fE0R6HzZ9O4" frameborder="0" allowfullscreen mark="crwd-mark"></iframe></div>
+
 
 ## <a name='Talking'></a>Talking
 
@@ -219,7 +219,7 @@ To share a board, unlock the screen by pressing the lock symbol on the right han
     
     If you have selected multiple symbols use NEXT to go to the next symbol and repeat the process.
 
-<div><iframe width="420" height="315" src="https://www.youtube.com/embed/KZwCP4PkM4I" frameborder="0" allowfullscreen mark="crwd-mark"></iframe></div>
+
 
 ### <a name='HowdoIswitchtoadifferentvoice'></a>How do I switch to a different voice?
 
@@ -243,17 +243,17 @@ To create a new folder, begin by unlocking the screen selecting the lock button 
 
 Once you have named the folder you can upload an image in a similar manner to making a tile with a color setting and label. This new folder will automatically link to a board above it (if included a row of tiles). It will appear in your list of boards as an empty board until it is populated with symbols and labels.
 
-<div><iframe width="420" height="315" src="https://www.youtube.com/embed/FPfbrAtj1Zg" frameborder="0" allowfullscreen mark="crwd-mark"></iframe></div>
+
 
 ### <a name='HowdoIpersonalizeanexistingboardinCboard'></a>How do I personalize an existing board in Cboard?
 
 In order to personalize an existing board, select the LOCK on the top right hand corner of the bar above the board, (below the arrow with a cross). Once you have done this, another bar will appear below the black HOME bar, and you will find a small block (EDIT) icon on the left hand side to add a tile or cell. Once the block is selected, the grey bar should turn blue, and on the right hand side you will see a small trash can and a pencil.
 
-![personalize an existing board](/images/help/personalize.png "personalize an existing board")
+![personalize an existing board](https://www.cboard.io/images/help/personalize.png "personalize an existing board")
 
 In order to personalize the board, select the pencil and you will be able to change the label, upload an image, and add Vocalization.
 
-<div><iframe width="420" height="315" src="https://www.youtube.com/embed/sRnVvafKBLM" frameborder="0" allowfullscreen mark="crwd-mark"></iframe></div>
+
 
 ### <a name='CanIusemyownpictureswheneditingaboard'></a>Can I use my own pictures when editing a board?
 
@@ -267,13 +267,13 @@ Yes! When you are editing a board, unlock the screen using the LOCK symbol. Then
 
 The same way you change the ordering of elements in a board, but instead of selecting and dragging, you choose the circle inside the pictogram/symbol square. To edit many symbols you can choose more than one. After doing so, select the PENCIL icon on the right hand side and this will allow you to edit the elements selected.
 
-<div><iframe width="420" height="315" src="https://www.youtube.com/embed/ZgRUamoF8Vk" frameborder="0" allowfullscreen mark="crwd-mark"></iframe></div>
+
 
 ### <a name='FindSymbols'></a>How can I find new symbols when I am editing a tile?
 
 Select the EDIT block icon on the left hand side of the board bar and choose the pictogram/symbol you wish to change. Select it and once the blue ring has a tick, go to the PENCIL icon on the right. Having selected the pencil you will notice that there is a MAGNIFYING GLASS icon for symbol searching. When the search feature is activated you will see SEARCH SYMBOL LIBRARY in an edit bar. Type in the concept / label / word you are looking for and symbols will appear. Once you have selected one symbol it will automatically return you to the edit TILE page.
 
-<div><iframe width="420" height="315" src="https://www.youtube.com/embed/-8OXT3b4Flk" frameborder="0" allowfullscreen mark="crwd-mark"></iframe></div>
+
 
 ### <a name='FixedBoards'></a>Can I place board tiles in fixed positions?
 
@@ -285,13 +285,13 @@ By default, when a new board is created, Cboard will add a **fluent board**. Any
 
 To convert a board into a fixed board, simply edit the board and switch the option in the toolbar to make it fixed. Your board will change its appearance and the rows and columns indicators will be displayed.
 
-![Fixed board](/images/help/fixedBoard.png "Fixed board")
+![Fixed board](https://www.cboard.io/images/help/fixedBoard.png "Fixed board")
 
 ### <a name='FixedRows'></a>How do I set a specific number of rows and columns in my board?
 
 First, you have to transform the board into a **fixed board** (see previous topic). In edition mode, your board will display rows and columns indicators. You can interact with these controls in order to increase or decrease the number of rows and columns you want.
 
-<div><iframe width="420" height="315" src="https://www.youtube.com/embed/XEAz85zrZ70" frameborder="0" allowfullscreen mark="crwd-mark"></iframe></div>
+
 
 ## <a name='Exportandimport-1'></a>Export and import
 
@@ -322,7 +322,7 @@ Display settings can be edited in SETTINGS, within the SYSTEM category. The Disp
 
 Yes! You can resize Tiles or Buttons in SETTINGS. In the category SYSTEM, select DISPLAY and you will be given 3 options for size: Standard, Large, Extra Large. See figure below:
 
-![Display capabilities](/images/help/display.png "Display capabilities")
+![Display capabilities](https://www.cboard.io/images/help/display.png "Display capabilities")
 
 ## <a name='Scanning'></a>Scanning
 
@@ -336,7 +336,7 @@ Scanning is where the items in the selection set are presented sequentially over
 
 The communicator builder is a feature that allows you to handle boards in order to copy, delete, publish, add and remove them. In order to access to the functionality you need to unlock settings and click on 'Build' buttton. You will see a new page structured on three different tabs: boards, public boards, all my boards. See figure below:
 
-![Communicator builder](/images/help/communicator.png "Communicator builder")
+![Communicator builder](https://www.cboard.io/images/help/communicator.png "Communicator builder")
 
 ### <a name='CommunicatorBoards'></a>Communicator boards
 
@@ -346,13 +346,13 @@ The default tab you will see in communicator builder is the communicator boards 
 
 * Set board as root: this buttton will define the board as the first board to be displayed every time you login to Cboard.
 
-![Communicator boards](/images/help/communicatorBoards.png "Communicator boards")
+![Communicator boards](https://www.cboard.io/images/help/communicatorBoards.png "Communicator boards")
 
 ### <a name='PublicBoards'></a>Public boards
 
 * Copy board: this buttton will create a copy of the board and it will add it into your communicator. As this is a copy of the public board, you can edit this board as you want without affecting the original public board.
 
-![Public boards](/images/help/PublicBoards.png "Public boards")
+![Public boards](https://www.cboard.io/images/help/PublicBoards.png "Public boards")
 
 ### <a name='Allmyboards'></a>All my boards
 
@@ -368,4 +368,4 @@ Please note that JUST registered users can access to this tab functionality.
     
  * Delete board: This action will delete the board and it cannot be recovered. The board will be removed from the database.
 
-![All my boards](/images/help/AllmyBoards.png "All my boards")
+![All my boards](https://www.cboard.io/images/help/AllmyBoards.png "All my boards")
