@@ -59,15 +59,13 @@
 
 Cboard is a free web application for children and adults with speech and language impairments, facilitating communication with pictures and text-to-speech.
 
-<div><iframe width="420" height="315" src="https://www.youtube.com/embed/pjoLEtiFf2A" frameborder="0" allowfullscreen mark="crwd-mark"></iframe></div>
-
 ## <a name='Registrationandlogin'></a>Registration and login
 
 ### <a name='HowdoIregisterforCboard'></a>How do I register for Cboard?
 
 To register for Cboard, begin by following the steps on the Welcome page where you will find a choice of logins.
 
-![Cboard website](/images/help/website.png "Cboard website")
+![Cboard website](https://www.cboard.io/images/help/website.png "Cboard website")
 
 ![Welcome page](/images/help/welcome-page.png "Welcome page")
 
