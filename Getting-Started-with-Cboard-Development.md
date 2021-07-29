@@ -47,7 +47,7 @@ It's also recommended to examine some of the featured repositories to see how th
 
 Many user post ideas and suggestions for improvements to Cboard on the discussions page. You can find the page here: [https://github.com/cboard-org/cboard/discussions/](https://github.com/cboard-org/cboard/discussions)
 
-OBS Studio currently tracks bugs on [GitHub Issues](https://github.com/obsproject/obs-studio/issues).
+Cboard currently tracks bugs on [GitHub Issues](https://github.com/cboard-org/cboard/issues).
 
 Feel free to explore ideas, issues, suggestions, and bugs, and if you feel so inclined, try your hand at implementing one!
 
