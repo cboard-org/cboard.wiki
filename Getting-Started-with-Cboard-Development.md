@@ -17,8 +17,11 @@ Our developer community is always helpful to new developers wanting to get their
 ### 1. Get the code
 Check out the source code for Cboard from Github: [https://github.com/cboard-org/cboard](https://github.com/cboard-org/cboard)
 
+Create your own fork of Cboard repository. You can use the 'fork button' that is in the top-right corner.
+
+Clone it.
 ```
-git clone --recursive https://github.com/cboard-org/cboard.git
+git clone --recursive https://github.com/%user%/cboard.git
 ```
 
 Don't forget the `--recursive` argument to get all submodules.
@@ -26,6 +29,15 @@ Don't forget the `--recursive` argument to get all submodules.
 ### 2. Build the code
 The next step is to get the program building so that you can start making your modifications.
 
+Install packages using Npm or Yarn. With Npm move to Cboard directory and run
+
+```
+npm install
+```
+Start Cboard (by default) on [http://localhost:3000](http://localhost:3000) using:
+```
+npm start
+```
 ### 3. Read the documentation
 Cboard reference documentation can be found here: [[Cboard Architecture Reference]]
 
