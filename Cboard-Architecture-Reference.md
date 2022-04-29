@@ -10,3 +10,11 @@
 * Cboard uses a translation service in the cloud called Crowdin.
 
 ![Cboard Architecture](https://github.com/cboard-org/cboard-io/blob/master/images/cboard-architecture.png)
+
+![Cboard Architecture 2](https://user-images.githubusercontent.com/80465873/165971934-61c92a7a-8c35-4096-97a6-e2e0f2a2e02a.png)
+
+# Deploy
+
+![Deploy](https://user-images.githubusercontent.com/80465873/165971876-121775ed-2afb-4d86-b533-cadb7761957b.png)
+
+
